@@ -314,17 +314,13 @@ d.innerHTML = `
     var f = i("slideshow-top-container")
       , h = i("game-title");
     h.innerText = r.a.title;
-    var m = i("progress-spinner");
     m.innerHTML = '<div class="bounce0"></div><div class="bounce1"></div><div class="bounce2">',
     m.setAttribute("class", "spinner");
-    w.style.width = "0%";
-    v.innerText = "0%";
-    y.innerText = "Loading";
     var b = i("slideshow-images")
       , x = i("slideshow-nav")
       , S = i("game-container")
       , L = document.createElement("canvas");
-    var ld=document.createElement("div");ld.id="custom-loader";ld.style.cssText="position:fixed;top:0;left:0;width:100%;height:100%;background:#000 url('game_assets/loading.png') center center no-repeat;background-size:contain;z-index:9999;";document.body.appendChild(ld);
+    var ld=document.createElement("div");ld.id="custom-loader";ld.style.cssText="position:fixed;top:0;left:0;width:100%;height:100%;background:#000 url('loading.png') center center no-repeat;background-size:contain;z-index:9999;";document.body.appendChild(ld);
     L.setAttribute("id", "game"),
     s.appendChild(c),
     c.appendChild(l),
